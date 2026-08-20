@@ -1,0 +1,25 @@
+﻿food_name,cuisine,calories,protein,carbs,fat,vegetarian
+Chicken Biryani,Indian,550,30,65,18,false
+Paneer Tikka,Indian,320,20,12,20,true
+Dal Tadka,Indian,280,14,35,9,true
+Chole Bhature,Indian,620,18,75,25,true
+Masala Dosa,Indian,380,8,55,14,true
+Chicken Curry,Indian,450,35,20,22,false
+Palak Paneer,Indian,340,18,15,22,true
+Rajma Rice,Indian,420,16,65,10,true
+Grilled Chicken,American,420,45,8,20,false
+Chicken Salad,American,350,38,18,14,false
+Beef Burger,American,650,35,45,35,false
+Veggie Burger,American,420,20,45,16,true
+Grilled Salmon,Mediterranean,480,42,5,30,false
+Greek Salad,Mediterranean,280,8,12,22,true
+Hummus,Mediterranean,240,8,20,14,true
+Falafel,Mediterranean,330,13,35,17,true
+Pasta Alfredo,Italian,620,18,65,32,true
+Margherita Pizza,Italian,550,22,60,24,true
+Chicken Pasta,Italian,580,35,62,20,false
+Vegetable Pasta,Italian,420,15,65,12,true
+Sushi Roll,Japanese,350,18,55,8,false
+Chicken Teriyaki,Japanese,480,32,45,16,false
+Miso Soup,Japanese,90,6,8,3,true
+Tofu Stir Fry,Japanese,320,20,25,14,true
